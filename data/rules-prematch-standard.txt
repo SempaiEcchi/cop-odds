@@ -1,0 +1,17 @@
+-- GENERATED from template "Prematch Standard" (targets floored at 110 %).
+-- ( [ (market,(targetPct,pairsId?)) ], defaultPct, globalLadderId? )
+( [ ("HANDICAP", (110.0, Just "fbmax20"))
+  , ("1H_HANDICAP", (110.0, Just "fbmax20"))
+  , ("ODD_EVEN_FT", (110.0, Just "fbmax20"))
+  , ("DRAW_NO_BET_FT", (110.0, Just "fbmax20"))
+  , ("TOTAL_GOALS_1H", (110.0, Just "fbmax20"))
+  , ("TOTAL_GOALS_FT", (110.0, Just "fbmax20"))
+  , ("MATCH_WINNER_1H", (110.0, Nothing))
+  , ("MATCH_WINNER_FT", (110.0, Nothing))
+  , ("DOUBLE_CHANCE_FT", (110.0, Nothing))
+  , ("HANDICAP_3WAY_1H", (110.0, Nothing))
+  , ("HANDICAP_3WAY_FT", (110.0, Nothing))
+  ]
+, 110.0
+, Just "fbmax50"
+)

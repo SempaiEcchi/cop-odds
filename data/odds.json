@@ -1,0 +1,403 @@
+{
+  "source": "sample",
+  "markets": [
+    {
+      "key": "1H_CORRECT_SCORE",
+      "outcomes": [
+        {
+          "fair": 2.8967,
+          "ref": 2.25
+        },
+        {
+          "fair": 5.1497,
+          "ref": 4.0
+        },
+        {
+          "fair": 16.7364,
+          "ref": 13.0
+        },
+        {
+          "fair": 65.6583,
+          "ref": 51.0
+        },
+        {
+          "fair": 6.4371,
+          "ref": 5.0
+        },
+        {
+          "fair": 10.943,
+          "ref": 8.5
+        },
+        {
+          "fair": 33.4728,
+          "ref": 26.0
+        },
+        {
+          "fair": 104.2808,
+          "ref": 81.0
+        },
+        {
+          "fair": 21.8861,
+          "ref": 17.0
+        },
+        {
+          "fair": 43.7722,
+          "ref": 34.0
+        },
+        {
+          "fair": 86.2569,
+          "ref": 67.0
+        },
+        {
+          "fair": 86.2569,
+          "ref": 67.0
+        },
+        {
+          "fair": 130.0291,
+          "ref": 101.0
+        }
+      ]
+    },
+    {
+      "key": "1H_HANDICAP",
+      "outcomes": [
+        {
+          "fair": 2.3231,
+          "ref": 2.15
+        },
+        {
+          "fair": 1.7558,
+          "ref": 1.625
+        }
+      ]
+    },
+    {
+      "key": "1X2_BTS_FT",
+      "outcomes": [
+        {
+          "fair": 7.0,
+          "ref": 7.0
+        },
+        {
+          "fair": 4.75,
+          "ref": 4.75
+        },
+        {
+          "fair": 2.75,
+          "ref": 2.75
+        },
+        {
+          "fair": 2.4,
+          "ref": 2.4
+        }
+      ]
+    },
+    {
+      "key": "3_WAY HANDICAP",
+      "outcomes": [
+        {
+          "fair": 3.2652,
+          "ref": 2.875
+        },
+        {
+          "fair": 3.4071,
+          "ref": 3.0
+        },
+        {
+          "fair": 2.4986,
+          "ref": 2.2
+        }
+      ]
+    },
+    {
+      "key": "BOTH_TEAMS_TO_SCORE_1H",
+      "outcomes": [
+        {
+          "fair": 2.9316,
+          "ref": 2.72
+        },
+        {
+          "fair": 1.5177,
+          "ref": 1.4082
+        }
+      ]
+    },
+    {
+      "key": "BOTH_TEAMS_TO_SCORE_FT",
+      "outcomes": [
+        {
+          "fair": 1.636,
+          "ref": 1.5263
+        },
+        {
+          "fair": 2.5724,
+          "ref": 2.4
+        }
+      ]
+    },
+    {
+      "key": "CORRECT_SCORE",
+      "outcomes": [
+        {
+          "fair": 9.0913,
+          "ref": 6.5
+        },
+        {
+          "fair": 8.392,
+          "ref": 6.0
+        },
+        {
+          "fair": 13.2873,
+          "ref": 9.5
+        },
+        {
+          "fair": 29.3718,
+          "ref": 21.0
+        },
+        {
+          "fair": 57.345,
+          "ref": 41.0
+        },
+        {
+          "fair": 141.2646,
+          "ref": 101.0
+        },
+        {
+          "fair": 10.4899,
+          "ref": 7.5
+        },
+        {
+          "fair": 8.392,
+          "ref": 6.0
+        },
+        {
+          "fair": 13.2873,
+          "ref": 9.5
+        },
+        {
+          "fair": 29.3718,
+          "ref": 21.0
+        },
+        {
+          "fair": 57.345,
+          "ref": 41.0
+        },
+        {
+          "fair": 141.2646,
+          "ref": 101.0
+        },
+        {
+          "fair": 18.1826,
+          "ref": 13.0
+        },
+        {
+          "fair": 16.7839,
+          "ref": 12.0
+        },
+        {
+          "fair": 23.7772,
+          "ref": 17.0
+        },
+        {
+          "fair": 47.5544,
+          "ref": 34.0
+        },
+        {
+          "fair": 93.7102,
+          "ref": 67.0
+        },
+        {
+          "fair": 47.5544,
+          "ref": 34.0
+        },
+        {
+          "fair": 40.5611,
+          "ref": 29.0
+        },
+        {
+          "fair": 57.345,
+          "ref": 41.0
+        },
+        {
+          "fair": 93.7102,
+          "ref": 67.0
+        },
+        {
+          "fair": 113.2914,
+          "ref": 81.0
+        },
+        {
+          "fair": 93.7102,
+          "ref": 67.0
+        },
+        {
+          "fair": 141.2646,
+          "ref": 101.0
+        }
+      ]
+    },
+    {
+      "key": "DOUBLE_CHANCE_FT",
+      "outcomes": [
+        {
+          "fair": 3.1223,
+          "ref": 2.875
+        },
+        {
+          "fair": 1.2358,
+          "ref": 1.1111
+        },
+        {
+          "fair": 1.1487,
+          "ref": 1.0625
+        }
+      ]
+    },
+    {
+      "key": "HALF TIME 3_WAY HANDICAP",
+      "outcomes": [
+        {
+          "fair": 4.5152,
+          "ref": 4.0
+        },
+        {
+          "fair": 2.0694,
+          "ref": 1.8333
+        },
+        {
+          "fair": 3.3864,
+          "ref": 3.0
+        }
+      ]
+    },
+    {
+      "key": "HANDICAP",
+      "outcomes": [
+        {
+          "fair": 1.9733,
+          "ref": 1.825
+        },
+        {
+          "fair": 2.0274,
+          "ref": 1.875
+        }
+      ]
+    },
+    {
+      "key": "MATCH_WINNER_1H",
+      "outcomes": [
+        {
+          "fair": 16.6579,
+          "ref": 15.0
+        },
+        {
+          "fair": 5.275,
+          "ref": 4.75
+        },
+        {
+          "fair": 1.3326,
+          "ref": 1.2
+        }
+      ]
+    },
+    {
+      "key": "MATCH_WINNER_FT",
+      "outcomes": [
+        {
+          "fair": 7.7237,
+          "ref": 7.0
+        },
+        {
+          "fair": 5.2411,
+          "ref": 4.75
+        },
+        {
+          "fair": 1.4712,
+          "ref": 1.3333
+        }
+      ]
+    },
+    {
+      "key": "NEXT_GOAL_FT",
+      "outcomes": [
+        {
+          "fair": 2.6084,
+          "ref": 2.3
+        },
+        {
+          "fair": 7.3715,
+          "ref": 6.5
+        },
+        {
+          "fair": 2.0792,
+          "ref": 1.8333
+        }
+      ]
+    },
+    {
+      "key": "ODD_EVEN_FT",
+      "outcomes": [
+        {
+          "fair": 1.9628,
+          "ref": 1.8
+        },
+        {
+          "fair": 2.0386,
+          "ref": 1.8696
+        }
+      ]
+    },
+    {
+      "key": "TOTAL_GOALS_1H",
+      "outcomes": [
+        {
+          "fair": 1.6984,
+          "ref": 1.5714
+        },
+        {
+          "fair": 2.4318,
+          "ref": 2.25
+        }
+      ]
+    },
+    {
+      "key": "TOTAL_GOALS_AWAY_FT",
+      "outcomes": [
+        {
+          "fair": 2.847,
+          "ref": 2.65
+        },
+        {
+          "fair": 1.5414,
+          "ref": 1.4348
+        }
+      ]
+    },
+    {
+      "key": "TOTAL_GOALS_FT",
+      "outcomes": [
+        {
+          "fair": 1.9733,
+          "ref": 1.825
+        },
+        {
+          "fair": 2.0274,
+          "ref": 1.875
+        }
+      ]
+    },
+    {
+      "key": "TOTAL_GOALS_HOME_FT",
+      "outcomes": [
+        {
+          "fair": 3.7081,
+          "ref": 3.45
+        },
+        {
+          "fair": 1.3693,
+          "ref": 1.274
+        }
+      ]
+    }
+  ]
+}

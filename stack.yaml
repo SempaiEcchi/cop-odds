@@ -1,0 +1,4 @@
+# Uses cop-odds.cabal. hspec + QuickCheck ship in this LTS (no extra-deps).
+snapshot: lts-22.28   # GHC 9.6.x
+packages:
+  - .

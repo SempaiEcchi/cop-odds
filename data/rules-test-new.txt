@@ -1,0 +1,23 @@
+-- GENERATED from template "Test New " (targets floored at 110 %).
+-- ( [ (market,(targetPct,pairsId?)) ], defaultPct, globalLadderId? )
+( [ ("HANDICAP", (110.0, Just "fbmax20alt"))
+  , ("1X2_BTS_FT", (125.0, Nothing))
+  , ("ODD_EVEN_FT", (110.0, Just "fbmax6"))
+  , ("NEXT_GOAL_FT", (110.0, Nothing))
+  , ("CORRECT_SCORE", (110.0, Nothing))
+  , ("DRAW_NO_BET_FT", (110.0, Just "fbmax6"))
+  , ("TOTAL_GOALS_FT", (110.0, Just "fbmax20alt"))
+  , ("MATCH_WINNER_1H", (110.0, Nothing))
+  , ("MATCH_WINNER_FT", (110.0, Nothing))
+  , ("1H_CORRECT_SCORE", (130.0, Nothing))
+  , ("DOUBLE_CHANCE_FT", (110.0, Nothing))
+  , ("HANDICAP_3WAY_1H", (110.0, Nothing))
+  , ("HANDICAP_3WAY_FT", (110.0, Nothing))
+  , ("TOTAL_GOALS_AWAY_FT", (110.0, Just "fbmax20alt"))
+  , ("TOTAL_GOALS_HOME_FT", (110.0, Just "fbmax20alt"))
+  , ("BOTH_TEAMS_TO_SCORE_1H", (110.0, Just "fbmax20alt"))
+  , ("BOTH_TEAMS_TO_SCORE_FT", (110.0, Just "fbmax20alt"))
+  ]
+, 110.0
+, Just "fbmax50"
+)
